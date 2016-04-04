@@ -47,5 +47,9 @@
     内部依赖关系为:
      common>model>client
      (client,manager)>service
-    设计原则:manager和service内聚在模块外，不对其他模块暴露(home-web除外).client，common，model对外部暴露。其他模块通过client层
-    提供的接口访问模块业务。client层需要定义client接口和service接口以及实现client接口。client接口的实现包括：参数校验，以及缓存前置操  作。service层实现client层的service接口。通过manager操作持久层，以及缓存重建或刷新。
+    设计原则:
+         manager和service内聚在模块外，不对其他模块暴露(home-web除外).
+         client，common，model对外部暴露。其他模块通过client层提供的接口访问模块业务。
+         client层需要定义client接口和service接口以及实现client接口。
+         client接口的实现包括：参数校验，以及缓存前置操作。
+         service层实现client层的service接口。通过manager操作持久层，以及缓存重建或刷新。
