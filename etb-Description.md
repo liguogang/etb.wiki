@@ -6,7 +6,7 @@
        3, 导购模块-buy
        4, 交易模块-trade
        5, common-网站所有共用的逻辑
-       5, 网站入口-home-web
+       6, 网站入口-home-web
 
     其中user,item,buy,trade内部分为5个模块:
        1, common 模块内共用的逻辑-如模块内常量，枚举，工具类等
