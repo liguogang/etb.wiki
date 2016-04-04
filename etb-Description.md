@@ -1,0 +1,24 @@
+   1，etb(easy to buy)
+
+   项目模块划分6个模块:
+       1，用户模块-user
+       2，商品模块-item
+       3, 导购模块-buy
+       4, 交易模块-trade
+       5, common-网站所有共用的逻辑
+       5, 网站入口-home-web
+
+    其中user,item,buy,trade内部分为5个模块:
+       1, common 模块内共用的逻辑-如模块内常量，枚举，工具类等
+       2, model 模块内模型层-如DO,DTO,枚举等
+       3，manager 模块内数据层逻辑-如，DAO操作等
+       4，service 模块内业务层逻辑-如，数据的查询组装
+       5，client 暴露给外部调用模块内逻辑-如，前缀参数检测，缓存前置操作。
+    内部依赖关系为:
+     common>model>client
+     (client,manager)>service
+    设计原则:manager和service内聚在模块外，不对其他模块暴露(home-web除外).client，common，model对外部暴露。其他模块通过client层
+    提供的接口访问模块业务。client层需要定义client接口和service接口以及实现client接口。client接口的实现包括：参数校验，以及缓存前置操  作。service层实现client层的service接口。通过manager操作持久层，以及缓存重建或刷新。
+
+   1.1 用户模块-user
+       
