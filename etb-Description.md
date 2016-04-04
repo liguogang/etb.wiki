@@ -3,6 +3,8 @@
 
        1，spring mvc4.x+velocity整合，渲染与数据分离，
             即：一个接口可以根据url是.htm或.do返回html和json数据。
+            访问:http://localhost:8080/etb/order/123 http://localhost:8080/etb/order/123.do
+                http://localhost:8080/etb/order/123.htm http://localhost:8080/etb/order/123.json
 
        2, 基于注解的controller，service，value-placeholder
             即：在以后的开发中，注解作为第一选择。注解搞不定的地方再显示注册
