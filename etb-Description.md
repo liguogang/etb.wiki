@@ -1,8 +1,16 @@
    1，etb(easy to buy)
-   项目基本结构搭成。现有的功能包括:
+   项目基本结构搭成,运行环境,JDK7(后续改为JDK8),tomcat8。现有的功能包括:
 
        1，spring mvc4.x+velocity整合，渲染与数据分离，
             即：一个接口可以根据url是.htm或.do返回html和json数据。
+
+       2, 基于注解的controller，service，value-placeholder
+            即：在以后的开发中，注解作为第一选择。注解搞不定的地方再显示注册
+   
+       3，基于restful的页面访问风格
+            参考:这两个页面
+                http://localhost:8080/etb/order/123
+                http://localhost:8080/etb/order
 
        2，多套环境配置参数差异化-spring placeholder。
             目前划分了，dev，test，prod三套环境，配置参数通过编译参数区分。
