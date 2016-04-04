@@ -1,4 +1,12 @@
    1，etb(easy to buy)
+   项目基本结构以及搭成。现有的功能包括:
+
+       1，spring mvc4.x+velocity整合，渲染与数据分离，即：一个接口可以根据url是.htm或.do返回html和json数据。
+
+       2，多套环境配置参数差异化-spring placeholder。目前划分了，dev，test，prod三套环境，配置参数通过编译参数区分。即:通过-Dsystem.env可以区分不同环境。改变运行参数
+
+       3，项目日志框架搭建完成-log4j2。各个模块warn，info日志输出到单独的文件中。error级别日志，向上数据到common-error.log中。同时开发环境输出到console。
+       4，项目模块划分完成。
 
    项目模块划分6个模块:
 
