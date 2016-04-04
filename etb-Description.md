@@ -20,7 +20,7 @@
 
        5，项目日志框架搭建完成-log4j2。
             各个模块warn，info日志输出到单独的文件中。
-            error级别日志，向上数据到common-error.log中。同时开发环境输出到console。
+            error级别日志，向上输出到common-error.log中。同时开发环境输出到console。
        6，项目模块划分完成。
 
    项目模块划分6个模块:
