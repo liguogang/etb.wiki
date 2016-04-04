@@ -1,12 +1,19 @@
    1，etb(easy to buy)
 
    项目模块划分6个模块:
+
        1，用户模块-user
+
        2，商品模块-item
+
        3, 导购模块-buy
+
        4, 交易模块-trade
+
        5, common-网站所有共用的逻辑
+
        6, 网站入口-home-web
+
 
     其中user,item,buy,trade内部分为5个模块:
        1, common 模块内共用的逻辑-如模块内常量，枚举，工具类等
