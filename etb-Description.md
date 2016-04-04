@@ -1,5 +1,5 @@
    1，etb(easy to buy)
-   项目基本结构以及搭成。现有的功能包括:
+   项目基本结构搭成。现有的功能包括:
 
        1，spring mvc4.x+velocity整合，渲染与数据分离，
             即：一个接口可以根据url是.htm或.do返回html和json数据。
